@@ -1,23 +1,23 @@
 class EitCli < Formula
   desc "CLI tool for EIT services (Statuspage, JitBit, LDAP, BeyondTrust, and more)"
   homepage "https://github.com/eitumd/eit-cli"
-  version "0.10.1"
+  version "0.10.2"
 
   on_macos do
     on_intel do
-      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.1/eit-darwin-amd64.tar.gz"
-      sha256 "ad28354a203604c857363af7a29559e8221edd9165f71481df3c510694e30034"
+      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.2/eit-darwin-amd64.tar.gz"
+      sha256 "c63a1ded5f9922c97b1cb04ad3bd377bced63f9f28fd8845c3aab8c114728f67"
     end
     on_arm do
-      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.1/eit-darwin-arm64.tar.gz"
-      sha256 "fe3262e63fabfaa4022253c30b55ea493fe9f616da64a1274a25b50e98d1886a"
+      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.2/eit-darwin-arm64.tar.gz"
+      sha256 "5b66eb1c6a0f7ec677abe415e54a0443dae05031cf8b3376900c85192114018f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.1/eit-linux-amd64.tar.gz"
-      sha256 "b619e42cc7c48d6d33b33c6d7d45a3f5582b86356f19b383fa0b3ba69057c2ce"
+      url "https://github.com/eitumd/eit-cli/releases/download/v0.10.2/eit-linux-amd64.tar.gz"
+      sha256 "1e917e54757f80b1ddb1698d93da4298dc8a8693b2a7b0c1d229e43fc13611d0"
     end
   end
 
